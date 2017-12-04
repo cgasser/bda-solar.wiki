@@ -5,9 +5,9 @@ Wenn wir ein Wiki benötigen könnten wir auch damit arbeiten.
 
 ## Für was wollen wir Wiki Nutzen?
 * How-To's 
-* * Wie greife ich auf die Cloudera DC's Server zu?
+  * Wie greife ich auf die Cloudera DC's Server zu?
 
 * Technische Dokumentation die noch ändern kann
-** Z.B. Was für Daten Sourcen wir zur Zeit von wo?
+  * Z.B. Was für Daten Sourcen wir zur Zeit von wo?
 
 

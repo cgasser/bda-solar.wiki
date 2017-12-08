@@ -1,0 +1,25 @@
+# Übersicht
+Zur Speicherung und Verarbeitung der Solardaten wird auf eine Cloudera Hadoop Installation gesetzt. Die Server Infrastruktur wird mit der Swisscom Cloud Lösung "Dynamic Computing Services" DCS realsiert. 
+
+[Gemäss Cloudera](https://www.cloudera.com/documentation/enterprise/latest/topics/cm_ig_host_allocations.html#Untitled1) empfiehlt es sich für ein sehr kleines Setup und ohne hohe Verfügbarkeit folgendes Setup:
+* 1 Master Host
+* 1 Edge Host
+* 3-10 Worker Host 
+
+# Setup
+Die folgenden VM’s wurden mit der Swisscom Cloud Produkt DCS in der vAPP_Solar erstellt:
+
+| Server Name | Beschreibung | IP Adresse | User |
+| -- | -- | -- | -- |
+| sh-01 |Source Host: Kafka und Data Sourcing und Bereitstellungs Aufgaben | 193.246.208.181 172.16.10.103 |**Admin:** root **pw:** siehe DCS<br> **User:** bda **pw:** tester11 (sudo rechte) |
+| eh-01 | Edge/Utility Host: Cloudera Server |193.246.208.147 172.16.10.100 |**Admin:** root **pw:** siehe DCS<br> **User:** bda **pw:** tester11 (sudo rechte) |
+| nh-01 | Name Host: Cloudera  Server | 172.16.10.105 |  |
+| wh-01 | Worker Host1: Cloudera  Server | 172.16.10.101 |  |
+| wh-02 | Worker Host2: Cloudera  Server | 172.16.10.102 |  |
+| wh-03 | Worker Host3: Cloudera  Server | 172.16.10.104 |  |
+
+Auf den Server EN-01, NH-01 und WH-01-3  ist die Hadoop distribution Cloudera installiert. Welche die Daten aus dem Kafka (SH-01) bezieht.
+
+Für einen schnellen Einstieg lohnt es sich zuerst mal die quick starts single host's von Cloudera anzuschauen und zu benutzen (VM's, Docker).
+Beschreibung: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart.html
+Docker: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html

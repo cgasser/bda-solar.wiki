@@ -24,10 +24,11 @@ Für einen schnellen Einstieg lohnt es sich zuerst mal die quick starts single h
 Beschreibung: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart.html
 Docker: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html
 
-# Known Issue
-## CM guid error
+## Known Issues
+### CM guid error
 _ERROR Error, CM server guid updated, expected ae313033-319d-4add-af2f-d0529482f457, received 3802237f-7b14-4dcf-8c16-74842330185b_
 
-Solution: Remove guid file on each host and restart cloudera agent with following commands: <br>
+### Solution <br>
+Remove guid file on each host and restart cloudera agent with following commands: <br>
 _rm /var/lib/cloudera-scm-agent/cm_guid_ <br>
 _service cloudera-scm-agent restart_ <br>

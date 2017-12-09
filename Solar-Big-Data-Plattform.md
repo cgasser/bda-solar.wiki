@@ -30,5 +30,5 @@ _ERROR Error, CM server guid updated, expected ae313033-319d-4add-af2f-d0529482f
 
 ### Solution <br>
 Remove guid file on each host and restart cloudera agent with following commands: <br>
-_rm /var/lib/cloudera-scm-agent/cm_guid_ <br>
-_service cloudera-scm-agent restart_ <br>
+* _rm /var/lib/cloudera-scm-agent/cm_guid_ <br>
+* _service cloudera-scm-agent restart_ <br>

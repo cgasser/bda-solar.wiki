@@ -34,7 +34,7 @@ Remove guid file on each host and restart cloudera agent with following commands
 * _service cloudera-scm-agent restart_ <br>
 
 ### Hosts
-Ubuntu has default wrong hosts setting therefor for each host the /etc/hosts has to be changed as following:
-127.0.0.1       localhost
-172.0.0.1       wh03
-172.16.10.104   wh03.ip-plus.net wh03
+Ubuntu has default wrong hosts setting therefor for each host the /etc/hosts has to be changed as following:<br>
+127.0.0.1  <tb>     localhost <br>
+172.0.0.1  <tb>      wh03 <br>
+172.16.10.104 <tb>   wh03.ip-plus.net wh03 <br>

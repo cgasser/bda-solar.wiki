@@ -32,3 +32,9 @@ _ERROR Error, CM server guid updated, expected ae313033-319d-4add-af2f-d0529482f
 Remove guid file on each host and restart cloudera agent with following commands: <br>
 * _rm /var/lib/cloudera-scm-agent/cm_guid_ <br>
 * _service cloudera-scm-agent restart_ <br>
+
+### Hosts
+Ubuntu has default wrong hosts setting therefor for each host the /etc/hosts has to be changed as following:
+127.0.0.1       localhost
+172.0.0.1       wh03
+172.16.10.104   wh03.ip-plus.net wh03

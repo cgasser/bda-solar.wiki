@@ -24,6 +24,13 @@ Für einen schnellen Einstieg lohnt es sich zuerst mal die quick starts single h
 Beschreibung: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart.html
 Docker: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html
 
+## Tips
+### Change size of WV
+https://www.brianchristner.io/how-to-resize-ubuntu-root-partition/ <br>
+Alternative: <br>
+- You need to increas the allocated size over vm manager
+-  You need to change the partition sd5 see https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed#116367
+
 ## Known Issues
 ### CM guid error
 _ERROR Error, CM server guid updated, expected ae313033-319d-4add-af2f-d0529482f457, received 3802237f-7b14-4dcf-8c16-74842330185b_
@@ -33,8 +40,22 @@ Remove guid file on each host and restart cloudera agent with following commands
 * _rm /var/lib/cloudera-scm-agent/cm_guid_ <br>
 * _service cloudera-scm-agent restart_ <br>
 
-### Hosts
-Ubuntu has default wrong hosts setting therefor for each host the /etc/hosts has to be changed as following:<br>
-127.0.0.1  <tb>     localhost <br>
-172.0.0.1  <tb>      wh03 <br>
+### Hosts Cloudera Agent (nh-01 wh-01-03)
+Ubuntu has default wrong hosts setting therefor on each host the /etc/hosts has to be changed as following: <br> <br>
+127.0.0.1  <tb>       localhost <br>
 172.16.10.104 <tb>   wh03.ip-plus.net wh03 <br>
+
+### Hosts Cloudera Server (eh-01)
+Folowing entry hst to be don on /etc/hosts:
+
+127.0.0.1       localhost
+
+172.16.10.100 <tb> <tb>  eh-01.ip-plus.net eh-01 <br>
+172.16.10.105 <tb> <tb>  nh-01.ip-plus.net nh-01 <br>
+172.16.10.101 <tb> <tb>  wh-01.ip-plus.net wh-01 <br>
+172.16.10.102 <tb> <tb>  wh-02.ip-plus.net wh-02 <br>
+172.16.10.104 <tb> <tb>  wh03.ip-plus.net wh03 <br>
+
+
+### Heart Beat
+Follow instuction here :

@@ -29,6 +29,9 @@ Docker: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstar
 ### Easy with CD
 See https://askubuntu.com/questions/56443/how-to-increase-the-disk-space-of-a-vmware-virtual-disk
 Use iso in DCS catalog.
+
+- On vmware use F2 to start boot loader. Than set cd to top
+- add iso ubunto to vm in order to start from it.
 #### Manual (not used)
 https://www.brianchristner.io/how-to-resize-ubuntu-root-partition/ <br>
 Alternative: <br>

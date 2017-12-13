@@ -25,7 +25,11 @@ Beschreibung: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/qui
 Docker: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html
 
 ## Tips
-### Change size of WV
+### Resizing the virtual disk
+### Easy with CD
+See https://askubuntu.com/questions/56443/how-to-increase-the-disk-space-of-a-vmware-virtual-disk
+Use iso in DCS catalog.
+#### Manual (not used)
 https://www.brianchristner.io/how-to-resize-ubuntu-root-partition/ <br>
 Alternative: <br>
 - You need to increas the allocated size over vm manager

@@ -14,7 +14,7 @@ Die folgenden VM’s wurden mit der Swisscom Cloud Produkt DCS in der vAPP_Solar
 | sh-01 |Source Host: Kafka und Data Sourcing und Bereitstellungs Aufgaben | 193.246.208.181 172.16.10.103 |**Admin:** root **pw:** siehe DCS<br> **User:** bda **pw:** ask claude (sudo rechte) |
 | eh-01 | Edge/Utility Host: Cloudera Server |193.246.208.147 172.16.10.100 |**Admin:** root **pw:** siehe DCS<br> **User:** bda **pw:** ask claude (sudo rechte) |
 | nh-01 | Name Host: Cloudera  Server | 172.16.10.105 |  |
-| wh-01 | Worker Host1: Cloudera  Server | 172.16.10.101 |  |
+| wh-01 | Worker Host1: Cloudera  Server | 172.16.10.106 |  |
 | wh-02 | Worker Host2: Cloudera  Server | 172.16.10.102 |  |
 | wh03 | Worker Host3: Cloudera  Server | 172.16.10.104 |  |
 

@@ -27,11 +27,21 @@ Docker: https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstar
 ## Tips
 ### Resizing the virtual disk
 ### Easy with CD
+1. Step 
 See https://askubuntu.com/questions/56443/how-to-increase-the-disk-space-of-a-vmware-virtual-disk
 Use iso in DCS catalog.
 
 - On vmware use F2 to start boot loader. Than set cd to top
-- add iso ubunto to vm in order to start from it.
+- add iso Ubuntu to vm in order to start from it.
+
+2. Step
+* Gparted-live extend the volume
+* pvresize -v /dev/sda5
+* vgdisplay -v # see the name of the Logical volume has to be extendet
+* lvresize -r -l+100%FREE /dev/ubuntu1404x64-vg/root
+
+
+https://stackoverflow.com/questions/26305376/resize2fs-bad-magic-number-in-super-block-while-trying-to-open
 #### Manual (not used)
 https://www.brianchristner.io/how-to-resize-ubuntu-root-partition/ <br>
 Alternative: <br>

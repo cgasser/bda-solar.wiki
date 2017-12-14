@@ -76,5 +76,8 @@ Folowing entry hst to be don on /etc/hosts:
 Remove host and uninstall any cloudera agent packages/lib's
 see https://www.cloudera.com/documentation/enterprise/5-9-x/topics/cm_ig_uninstall_cm.html
 
+uninstall haddop hdfs:
+sudo apt-get purge hadoop-2.4.*
+
 ### Heart Beat
 Follow instuction here :

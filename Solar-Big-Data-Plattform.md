@@ -72,6 +72,9 @@ Folowing entry hst to be don on /etc/hosts:
 172.16.10.102 <tb> <tb>  wh-02.ip-plus.net wh-02 <br>
 172.16.10.104 <tb> <tb>  wh03.ip-plus.net wh03 <br>
 
+### host is already known
+Remove host and uninstall any cloudera agent packages/lib's
+see https://www.cloudera.com/documentation/enterprise/5-9-x/topics/cm_ig_uninstall_cm.html
 
 ### Heart Beat
 Follow instuction here :

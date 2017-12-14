@@ -36,7 +36,6 @@ Use iso in DCS catalog.
 
 2. Step
 * Gparted-live extend the volume
-* pvresize -v /dev/sda5
 * vgdisplay -v # see the name of the Logical volume has to be extendet
 * lvresize -r -l+100%FREE /dev/ubuntu1404x64-vg/root
 

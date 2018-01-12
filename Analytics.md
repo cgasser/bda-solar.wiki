@@ -12,5 +12,5 @@ http://193.246.208.235:8000
 for user and pw ask Claude.
 
 ### Getting started
-http://jupyterhub.readthedocs.io/en/latest/getting-started/index.html
-https://www.youtube.com/watch?v=gSVvxOchT8Y&feature=youtu.be
+Manual: http://jupyterhub.readthedocs.io/en/latest/getting-started/index.html \\
+To watch: https://www.youtube.com/watch?v=gSVvxOchT8Y&feature=youtu.be

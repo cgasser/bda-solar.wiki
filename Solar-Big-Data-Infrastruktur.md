@@ -17,7 +17,7 @@ Die folgenden VM’s wurden mit der Swisscom Cloud Produkt DCS in der vAPP_Solar
 | wh-01 | Worker Host1: Cloudera  Server | 172.16.10.106 |  |
 | wh-02 | Worker Host2: Cloudera  Server | 172.16.10.102 |  |
 | wh03 | Worker Host3: Cloudera  Server | 172.16.10.104 |  |
-| wah-01| Analytics Host runns Jupyterhub | 172.16.10.111 |  |
+| ah-01| Analytics Host runns Jupyterhub | 172.16.10.111 |  |
 
 Auf den Server EN-01, NH-01 und WH-01-3  ist die Hadoop distribution Cloudera installiert. Welche die Daten aus dem Kafka (SH-01) bezieht.
 
